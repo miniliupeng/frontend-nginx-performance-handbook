@@ -1,0 +1,7 @@
+/* src/components/Chart.css */
+.chart-container {
+    padding: 2rem;
+    text-align: center;
+    background-color: #ffffff;
+    color: #333;
+}
