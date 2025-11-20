@@ -1,0 +1,31 @@
+# 依赖
+node_modules
+npm-debug.log
+yarn-error.log
+pnpm-lock.yaml
+
+# Git
+.git
+.gitignore
+.github
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 构建产物
+dist
+build
+
+# 编辑器配置
+.vscode
+.idea
+*.md
+
+# 示例目录 (构建镜像时不需要把教程文档也打进去)
+01-baseline
+02-build-optimizations
+03-nginx-deployment
+OUTLINE.md
+README.md
+

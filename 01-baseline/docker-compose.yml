@@ -12,6 +12,6 @@ services:
     container_name: portfolio-baseline-app
     # 端口映射: 将主机的 8080 端口映射到容器的 80 端口
     ports:
-      - "8080:80"
+      - '8080:80'
     # 重启策略: 除非手动停止，否则容器总会自动重启
-    restart: unless-stopped
+    # restart: unless-stopped
